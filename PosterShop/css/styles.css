@@ -2,12 +2,12 @@
 
 @font-face{
     font-family: 'Fira Sans';
-    src: url('/Fonts/FiraSans-Regular.ttf') format('woff2');
+    src: url('../../Fonts/FiraSans-Regular.ttf') format('woff2');
 }
 
 @font-face{
     font-family: 'Roboto';
-    src: url('/Fonts/Roboto-Regular.ttf') format('woff2');
+    src: url('../../Fonts/Roboto-Regular.ttf') format('woff2');
 }
 
 /* färger och margin i bodyn */
@@ -164,4 +164,5 @@ footer{
 .footer-links a{
     text-decoration: none;
     color: white;
+
 }
