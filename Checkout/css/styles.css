@@ -1,0 +1,158 @@
+
+/* Läser in två fonts från mappen */
+@font-face{
+    font-family: 'Fira Sans';
+    src: url('/Fonts/FiraSans-Regular.ttf') format('woff2');
+}
+
+@font-face{
+    font-family: 'Roboto';
+    src: url('/Fonts/Roboto-Regular.ttf') format('woff2');
+}
+
+/* bodyn */
+body{
+    margin:0;
+    background-color: black;
+    color: white;
+}
+
+/* header */
+header{
+    margin:0;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 30rem;
+    width: 100%;
+    background-color:#4ED986;
+    color: rgb(36, 33, 33);
+    font-size:xx-large;
+    font:900;
+    font-family: 'Roboto';
+    font-size: 40px;
+    font-weight: 700;
+    
+}
+
+
+header aside{
+    align-self: flex-start;
+    padding: 15px 0 0 25px
+}
+
+/*flexar allt mellan headern och footer*/
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10% 10% 0 10%;
+    
+}
+
+main h2{
+    font-family: 'Roboto';
+    align-self: flex-start;
+}
+
+/* griddar upp de två varorna */
+.Wares{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(311px, auto));
+    gap: 20px;
+    font-family: 'Fira Sans';
+}
+
+/*innehållet i varje kort */
+.big-card{
+    margin:0;
+    background: white;
+    color: black;
+    height:100%;
+    display:flex;
+    flex-direction: column;
+}
+
+.big-card img{
+    margin:0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.big-card section{
+    margin: 0;
+    flex:1;
+    padding-left: 20px;
+}
+
+.big-card figure{
+    margin:0;
+}
+
+button{
+    padding:8px;
+    border-radius: 6px;
+    color: white;
+    background-color: crimson;
+    border: none crimson;
+    font-size:large;
+    font-weight: bolder;
+    margin: 60px 0 20px 0;
+}
+
+/*tabell*/
+.tables{
+    margin:40px 0 0 0;
+    font-family: 'Roboto';
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.toprow td, .toprow tr{
+    background: rgb(85, 17, 23);
+    margin: 0;
+}
+
+.bottomrow td{
+    border-top: solid 1px white;
+    font-weight: bolder;
+}
+
+.middlerow td, .middlerow td, .bottomrow td{
+    padding: 10px 0 10px 0;
+    margin: 0;
+    font-size: large;
+}
+
+/* Gimme/Betala knappen*/
+.Buy-button{
+    margin:0;
+    display: flex;
+    align-self: flex-end;
+    justify-content: center;
+}
+
+.Buy-button button{
+    min-width: fit-content;
+}
+
+/* Här startar footern*/
+footer{
+    font-family: 'Fira Sans';
+    background:  #FFFFFF33;
+}
+
+.footer-links{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: white;
+}
